@@ -1,0 +1,18 @@
+trigger: none
+pool: selfhostedagent
+
+stages:
+  - stage: installterraform
+    displayName: Install Terraform
+
+    jobs:
+    - job: terraforminstall
+      steps:
+      
+      - task: TerraformInstaller@1
+        displayName: Install terraform
+        inputs:
+          terraformVersion: 'latest'
+
+
+
